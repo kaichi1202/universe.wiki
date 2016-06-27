@@ -1,5 +1,3 @@
-Welcome to the universe wiki!
-
 # チームメンバー
 * かいち
 * かざき
