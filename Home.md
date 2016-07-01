@@ -5,7 +5,7 @@
 * shunsuke/しゅんすけ
 * ???(He don't join the GitHub/GitHubには不参加)
 
-# What this?/概要
+# What's this?/概要
 This is the project of the web site./ウェブサイトのプロジェクトです。
 
 It is "MobileUniverse"./"MobileUniverse"という名前のウェブサイトです。
