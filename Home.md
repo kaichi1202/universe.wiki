@@ -1,3 +1,6 @@
+# Page URL/ページURL
+https://kaichi1202.github.io/universe/
+
 # Team member/チームメンバー
 * kaichi/かいち
 * kazaki/かざき
